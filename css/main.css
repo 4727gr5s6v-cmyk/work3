@@ -145,3 +145,27 @@ footer {
         overflow-x: auto;
     }
 }
+
+header { padding: 18px 0 0; }
+header img, header strong { vertical-align: middle; }
+header strong { display: inline-block; font: bold 24px Georgia, serif; color: #803e59; margin: 0 14px; }
+nav { margin-top: 16px; }
+nav a[aria-current], nav a:focus-visible { background: #783650; }
+main { display: flow-root; margin: 24px auto; padding: 28px 36px; }
+main > :first-child { margin: 0 0 18px; }
+h1 { text-align: left; }
+h3 { color: #803e59; }
+hr { border: 0; border-top: 1px solid #e8bfd0; margin: 24px 0; }
+figure { float: right; text-align: center; width: 240px; margin: 0 0 12px 30px; }
+figure img { width: 150px; height: auto; }
+figcaption { font-size: 14px; color: #803e59; }
+footer p { margin: 4px; font-size: 15px; }
+td { font-size: 15px; padding: 10px; }
+td:nth-child(1), td:nth-child(2) { white-space: nowrap; }
+@media (max-width: 700px) {
+    header strong { display: block; font-size: 19px; margin-top: 8px; }
+    nav a { padding: 12px 8px; font-size: 14px; }
+    main { padding: 18px; margin: 15px; }
+    h1 { font-size: 29px; }
+    figure { float: none; margin: 15px auto; max-width: 100%; }
+}

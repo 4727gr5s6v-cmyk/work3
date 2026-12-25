@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7fa;
+    color: #49363e;
+}
+
+header {
+    background: #f5d5e0;
+    text-align: center;
+    padding: 35px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #803e59;
+    margin: 10px;
+}
+
+h2 {
+    color: #a05273;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+nav {
+    background: #a65376;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 18px 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #783650;
+}
+
+main {
+    max-width: 1050px;
+    margin: 40px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #eedce4;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff5f9;
+    border: 1px solid #f1d5e1;
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #e8bfd0;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background: #a65376;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #fff0f5;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #dcb0c4;
+    border-radius: 8px;
+    font: inherit;
+}
+
+button {
+    background: #a65376;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #783650;
+}
+
+footer {
+    background: #f5d5e0;
+    text-align: center;
+    padding: 20px;
+    color: #803e59;
+}
+
+@media (max-width: 700px) {
+    main {
+        margin: 15px;
+        padding: 18px;
+        overflow-x: auto;
+    }
+}
